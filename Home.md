@@ -30,9 +30,8 @@
 安裝map server:\
 `sudo apt-get install ros-kinetic-map-server`
 
+# 介紹如何運行Navigation
+![](https://s4.aconvert.com/convert/p3r68-cdx67/cb8hu-2ho17.png)\
+上圖為Navigation運行架構圖
 
-
-
-
-
-![](https://s4.aconvert.com/convert/p3r68-cdx67/cb8hu-2ho17.png)
+Navigation主要分為兩個程式在運行，一個是負責處理定位方面的amcl，另一個則是負責處理避障、導航與控制方面的move_base
