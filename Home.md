@@ -17,8 +17,37 @@
 
 以下是launch檔內容
 
-123\
-123
+`<launch>`
+
+`#### publish laser -> base_link transform ###########`
+
+  `<node pkg="tf" type="static_transform_publisher" name="static_transform_publisher_base_link_to_laser"`\
+    `args="0.0 0.0 0.0 0.0 0.0 0.0 /base_link /laser 100" />`\
+args分別是x y z qx qy qz qw frame_id child_frame_id  period_in_ms
+
+`#### start the LMS1xx_node ##############################`
+
+  `<node pkg="lms1xx" type="LMS1xx_node" name="LMS1xx_node" output="screen">`\
+   `<param name="host" value="192.168.1.14"/>`\
+  `</node>`\
+host用來設定IP位置
+
+`#### start the laser_scan_matcher ##############################`
+
+  `<node pkg="laser_scan_matcher" type="laser_scan_matcher_node"`\
+    `name="laser_scan_matcher_node" output="screen">`\
+    `<param name="fixed_frame" value = "odom"/>`\
+  `</node>`\
+因為里程計的frame_id是odom，fixed_frame要設定為odom才會被認為是里程計
+
+`#### start the slam_gmapping ##############################`
+
+  `<node name="gmapping_node" pkg="gmapping" type="slam_gmapping">`\
+    `<param name="map_udpate_interval" value="0.5"/>`\
+  `</node>`\
+map_udpate_interval是地圖更新的速度，單位是秒/次數
+
+`</launch>`
 
 以下是需要透過apt安裝的程式
 
