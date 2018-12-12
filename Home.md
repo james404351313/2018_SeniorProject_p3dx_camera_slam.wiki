@@ -1,6 +1,6 @@
 Welcome to the 2018_SeniorProject_p3dx_camera_slam wiki!
 ![](https://s4.aconvert.com/convert/p3r68-cdx67/cbkek-1v7op.png)\
-上圖為程式運行架構圖
+上圖為Gmapping運行架構圖
 
 運行Gmapping需要發佈三項資料，分別是
 1. 雷射測距儀的雷射數據scan發佈在/scan
