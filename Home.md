@@ -1,2 +1,5 @@
 Welcome to the 2018_SeniorProject_p3dx_camera_slam wiki!
-![](https://drive.google.com/file/d/1cILpT1N4EvP1J5pMJtMYqWCJW6hEiy16/view?usp=sharing)
+
+運行Gmapping需要發佈三種資料,分別是scan發佈在/scan
+laser_to_baselink發佈在/tf
+baselink_to_odom發佈在/tf
